@@ -1,0 +1,5 @@
+FONDO CON TU PROPIA FOTO (opcional)
+Guarda una foto en esta carpeta con el nombre exacto:  fondo.jpg
+Se mostrará automáticamente como fondo de la portada, del login y del banner del panel.
+Si no existe, se usa el fondo tecnológico hero.svg.
+Recomendado: foto horizontal de al menos 1600 px de ancho (por ejemplo, una oficina o equipos de cómputo).
