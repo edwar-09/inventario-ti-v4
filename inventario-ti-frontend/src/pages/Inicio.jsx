@@ -14,7 +14,7 @@ const pasos = ['Inicia sesión', 'Registra tus equipos', 'Asigna y haz seguimien
 export default function Inicio() {
   useEffect(() => { document.title = 'Inventario TI | Control de activos tecnológicos' }, [])
   return (
-    <>
+    <div className="landing">
       <div className="top">
         <span className="marca">🖥️ Inventario TI</span>
         <Link className="btn claro" to="/login">Iniciar sesión</Link>
@@ -64,6 +64,6 @@ export default function Inicio() {
       </section>
 
       <footer>© 2026 Inventario TI · Sistema de control de activos tecnológicos</footer>
-    </>
+    </div>
   )
 }
